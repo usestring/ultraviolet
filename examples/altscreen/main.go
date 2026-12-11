@@ -4,8 +4,8 @@ import (
 	"log"
 	"strings"
 
-	uv "github.com/usestring/ultraviolet"
-	"github.com/usestring/ultraviolet/screen"
+	uv "github.com/charmbracelet/ultraviolet"
+	"github.com/charmbracelet/ultraviolet/screen"
 )
 
 func main() {

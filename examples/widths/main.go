@@ -18,7 +18,7 @@ import (
 	"log"
 	"strings"
 
-	uv "github.com/usestring/ultraviolet"
+	uv "github.com/charmbracelet/ultraviolet"
 	"github.com/charmbracelet/x/ansi"
 )
 

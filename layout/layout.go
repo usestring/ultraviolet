@@ -29,8 +29,8 @@ import (
 	"hash/fnv"
 	"math"
 
-	uv "github.com/usestring/ultraviolet"
-	"github.com/usestring/ultraviolet/internal/casso"
+	uv "github.com/charmbracelet/ultraviolet"
+	"github.com/charmbracelet/ultraviolet/internal/casso"
 )
 
 // floatPrecisionMultiplier scales cell positions into a higher-precision

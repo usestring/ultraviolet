@@ -2,7 +2,7 @@
 package screen
 
 import (
-	uv "github.com/usestring/ultraviolet"
+	uv "github.com/charmbracelet/ultraviolet"
 )
 
 // Clear clears the screen with empty cells. This is equivalent to filling the

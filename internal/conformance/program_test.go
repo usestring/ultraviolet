@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/usestring/ultraviolet/internal/conformance"
+	"github.com/charmbracelet/ultraviolet/internal/conformance"
 	"github.com/charmbracelet/x/ansi"
 )
 

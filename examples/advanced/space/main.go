@@ -8,8 +8,8 @@ import (
 	"math/rand"
 	"time"
 
-	uv "github.com/usestring/ultraviolet"
-	"github.com/usestring/ultraviolet/screen"
+	uv "github.com/charmbracelet/ultraviolet"
+	"github.com/charmbracelet/ultraviolet/screen"
 )
 
 func setupColors(width, height int) [][]color.Color {

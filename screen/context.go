@@ -5,7 +5,7 @@ import (
 	"image/color"
 	"strings"
 
-	uv "github.com/usestring/ultraviolet"
+	uv "github.com/charmbracelet/ultraviolet"
 	"github.com/clipperhouse/uax29/v2/graphemes"
 )
 
