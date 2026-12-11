@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	uv "github.com/charmbracelet/ultraviolet"
-	"github.com/charmbracelet/ultraviolet/internal/conformance"
+	uv "github.com/usestring/ultraviolet"
+	"github.com/usestring/ultraviolet/internal/conformance"
 )
 
 // paintMarker stands in for something an application drew over the text

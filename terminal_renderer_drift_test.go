@@ -29,7 +29,7 @@ func wideRows(glyph string, n int) []string {
 	return append(rows, fmt.Sprintf("counter %d", n))
 }
 
-// Reported in https://github.com/charmbracelet/ultraviolet/issues/210, from
+// Reported in https://github.com/usestring/ultraviolet/issues/210, from
 // which this test is adapted.
 func TestUnchangedWideRowsAreNotRepainted(t *testing.T) {
 	bytesPerFrame := func(glyph string) int {

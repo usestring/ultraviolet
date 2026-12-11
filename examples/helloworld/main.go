@@ -3,8 +3,8 @@ package main
 import (
 	"log"
 
-	uv "github.com/charmbracelet/ultraviolet"
-	"github.com/charmbracelet/ultraviolet/screen"
+	uv "github.com/usestring/ultraviolet"
+	"github.com/usestring/ultraviolet/screen"
 )
 
 func main() {

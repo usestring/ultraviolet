@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	uv "github.com/charmbracelet/ultraviolet"
-	"github.com/charmbracelet/ultraviolet/internal/conformance"
+	uv "github.com/usestring/ultraviolet"
+	"github.com/usestring/ultraviolet/internal/conformance"
 	"github.com/charmbracelet/x/ansi"
 )
 

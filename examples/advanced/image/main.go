@@ -17,8 +17,8 @@ import (
 
 	_ "image/jpeg" // Register JPEG format
 
-	uv "github.com/charmbracelet/ultraviolet"
-	"github.com/charmbracelet/ultraviolet/screen"
+	uv "github.com/usestring/ultraviolet"
+	"github.com/usestring/ultraviolet/screen"
 	"github.com/charmbracelet/x/ansi"
 	"github.com/charmbracelet/x/ansi/iterm2"
 	"github.com/charmbracelet/x/ansi/kitty"

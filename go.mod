@@ -1,4 +1,4 @@
-module github.com/charmbracelet/ultraviolet
+module github.com/usestring/ultraviolet
 
 go 1.26.0
 
