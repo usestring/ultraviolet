@@ -28,9 +28,12 @@ func (s *TerminalRenderer) updateHashmap(newbuf *RenderBuffer) {
 	height := newbuf.Height()
 
 	if len(s.oldhash) >= height && len(s.newhash) >= height {
-		// rehash changed lines
+		// Rehash changed lines. A line counts as changed only when its
+		// touch range moved off the -1 sentinel resetTouched leaves
+		// behind: the LineData pointer alone survives every render, so
+		// testing it would rehash every line every frame.
 		for i := range height {
-			if newbuf.Touched[i] != nil {
+			if newbuf.Touched[i] != nil && (newbuf.Touched[i].FirstCell != -1 || newbuf.Touched[i].LastCell != -1) {
 				// TODO: Investigate why this is needed. If we remove this
 				// line, scroll optimization does not work correctly. This
 				// should happen else where.
